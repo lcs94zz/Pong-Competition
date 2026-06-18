@@ -1,0 +1,7 @@
+# Fichiers generes (ne pas versionner)
+__pycache__/
+*.pyc
+logs/
+checkpoints/*.pt
+checkpoints/snapshots/
+*.png
